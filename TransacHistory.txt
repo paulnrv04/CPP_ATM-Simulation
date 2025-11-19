@@ -1,0 +1,12 @@
+Mon Oct 21 10:53:44 2024 - Transaction No. : 0
+Paul Nathan Valena Withrawed 1000
+Acc Num. :  75796New Balance - 9988000
+Mon Oct 21 10:53:47 2024 - Transaction No. : 1
+Paul Nathan Valena Deposited 2000
+Acc Num. :  75796New Balance - 9990000
+Mon Oct 21 10:54:42 2024 - Transaction No. : 0
+Paul Nathan Valena Withrawed 10000
+Acc Num. :  75796 New Balance - 9980000
+Mon Oct 21 10:54:44 2024 - Transaction No. : 1
+Paul Nathan Valena Deposited 5000
+Acc Num. :  75796 New Balance - 9985000

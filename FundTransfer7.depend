@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1763500948 source:c:\users\pauln\onedrive\desktop\compprog\fundtransfer7\fund7.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<ctime>
+	<conio.h>
+	<limits>
+	<cstdlib>
+	<thread>
+	<windows.h>
+	<io.h>
+	<fcntl.h>
+
